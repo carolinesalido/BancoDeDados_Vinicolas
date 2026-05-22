@@ -1,3 +1,9 @@
-*.env
-config/database.yml
-credentials.json
+# IntelliJ / DataGrip
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store

@@ -54,7 +54,7 @@ VALUES
 ('Cirò Rosso Classico', 'Tinto', 2021, 'Tinto estruturado, com frutas vermelhas e especiarias', 5);
 
 -- Criando usuario sommelier
-CREATE USER 'sommelier'@'localhost' IDENTIFIED BY 'S0MMELI3R@32';
+CREATE USER 'sommelier'@'localhost' IDENTIFIED BY 'SUA_SENHA_AQUI';
 GRANT SELECT (codVinicola, nomeVinicola) ON atividadesomativa02.vinicola TO 'sommelier'@'localhost';
 
 -- Criando limite de consultas
